@@ -4,19 +4,20 @@ A fast mech game for Windows: fly, fight, and duel a friend over Steam.
 
 ## Play
 
-1. Download **[BL1GHT-Launcher.exe](../../releases/latest/download/BL1GHT-Launcher.exe)** and open it.
-   Windows may warn that the publisher is unknown, because the file is not signed: *More info*, then *Run anyway*.
-2. Press **INSTALL**. The launcher downloads the game (about 1.2 GB) and keeps it up to date from then on.
-3. Start Steam and press **PLAY**, or go to **FRIENDS** and invite someone to a duel.
+1. Download **[BL1GHT-game.zip](../../releases/latest/download/BL1GHT-game.zip)** (about 1.2 GB) and unzip all of it.
+2. Open **BL1GHT.exe**. The first screen is the launcher: your pilot, settings, friends and what is new.
+3. To duel, start Steam first, then press **HOST A DUEL** or go to **FRIENDS** and invite someone.
 
-If your antivirus blocks the launcher, you do not need it: download **BL1GHT-game.zip** from the
-[newest release](../../releases/latest), unzip all of it and open BL1GHT.exe. That way does not update itself.
+**Updates:** the first screen tells you when there is a new version and opens this page. Download the new ZIP and unzip it
+to a new folder; your settings carry over. To duel, both players need the same version.
 
-To join a friend, keep the launcher or the game open and accept their Steam invite.
+The game is not signed, so Windows may say the publisher is unknown.
+
+The separate BL1GHT-Launcher.exe in each release is there for people who already use it. You do not need it.
 
 ## You need
 
 - Windows 10 or 11, 64-bit
 - A graphics card like an RTX 2060 or better
 - Steam, for duels. While you play, Steam shows "Spacewar", Valve's name for games in testing.
-- About 4 GB of free space while installing
+- About 4 GB of free space
