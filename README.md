@@ -1,10 +1,10 @@
-# BL1GHT
+﻿# BL1GHT
 
 A fast mech game for Windows: fly, fight, and duel a friend over Steam.
 
 ## Play
 
-1. Download **[BL1GHT-game.zip](../../releases/latest/download/BL1GHT-game.zip)** (about 1.2 GB) and unzip all of it.
+1. Download **[BL1GHT-game.zip](../../releases/latest/download/BL1GHT-game.zip)** (about 1.7 GB) and unzip all of it.
 2. Open **BL1GHT.exe**. The first screen is the launcher: your pilot, settings, friends and what is new.
 3. To duel, start Steam first, then press **HOST A DUEL** or go to **FRIENDS** and invite someone.
 
